@@ -3,17 +3,17 @@
 <a href="https://github.com/0xTimQ/free-gemini">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img alt="free-gemini: a free, open-source AI agent that works inside Chrome, with your own API key or a local model" src="assets/banner-light.png" width="100%">
+    <img alt="free-gemini: a free, open-source AI agent that works inside Chrome, with your own API key or a local model" src="assets/banner-dark.png" width="100%">
   </picture>
 </a>
 
 <br/>
 
-[![Cost](https://img.shields.io/badge/the_extension-$0-0e9e6a?style=flat-square)](#-what-is-this)
+[![Cost](https://img.shields.io/badge/the_extension-$0-3b6ef5?style=flat-square)](#-what-is-this)
 [![Browsers](https://img.shields.io/badge/browsers-Chrome_%2B_Edge-1F1E1D?style=flat-square&logo=googlechrome&logoColor=white)](#-step-1-check-your-browser)
-[![License](https://img.shields.io/badge/extension_license-Apache_2.0-1f7a5a?style=flat-square)](#-license--disclaimer)
-[![Stars](https://img.shields.io/github/stars/0xTimQ/free-gemini?style=flat-square&logo=github&color=0e9e6a)](https://github.com/0xTimQ/free-gemini/stargazers)
-[![Checked](https://img.shields.io/badge/checked-2026--12--15-1f7a5a?style=flat-square)](#-license--disclaimer)
+[![License](https://img.shields.io/badge/extension_license-Apache_2.0-3158c9?style=flat-square)](#-license--disclaimer)
+[![Stars](https://img.shields.io/github/stars/0xTimQ/free-gemini?style=flat-square&logo=github&color=3b6ef5)](https://github.com/0xTimQ/free-gemini/stargazers)
+[![Checked](https://img.shields.io/badge/checked-2026--12--15-3158c9?style=flat-square)](#-license--disclaimer)
 
 [![Follow @0xTimQ](https://img.shields.io/badge/Follow-@0xTimQ-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=0xTimQ)
 
